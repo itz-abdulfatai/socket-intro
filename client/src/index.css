@@ -1,0 +1,107 @@
+.app {
+  text-align: center;
+  padding: 2rem;
+}
+
+/* Main container */
+.chat-container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* Room label */
+.room-label {
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+/* Room buttons */
+.room-buttons {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+  justify-content: center;
+}
+
+/* General button */
+.btn {
+  padding: 10px 18px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: 0.2s;
+}
+
+.btn:hover {
+  background: #1e4fc9;
+}
+
+/* Secondary button */
+.btn.secondary {
+  background: #6b7280;
+}
+
+.btn.secondary:hover {
+  background: #555b63;
+}
+
+/* Message send bar */
+.message-box {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+/* Input styling */
+.message-input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* Send button */
+.send-btn {
+  background: #10b981;
+}
+
+.send-btn:hover {
+  background: #0d966b;
+}
+
+/* Messages list */
+.messages-title {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.messages-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each message */
+.message-item {
+  background: #f3f4f6;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #e5e7eb;
+  font-size: 15px;
+  width: 80%;
+}
+
+.message-mine {
+  position: relative;
+  left: 20%;
+  background: rgba(239, 195, 195, 0.392);
+}
